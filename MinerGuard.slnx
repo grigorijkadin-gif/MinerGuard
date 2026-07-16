@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/MinerGuard.App/MinerGuard.App.csproj" />
+    <Project Path="src/MinerGuard.Cli/MinerGuard.Cli.csproj" />
+    <Project Path="src/MinerGuard.Core/MinerGuard.Core.csproj" />
+    <Project Path="src/MinerGuard.Windows/MinerGuard.Windows.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/MinerGuard.Tests/MinerGuard.Tests.csproj" />
+  </Folder>
+</Solution>
